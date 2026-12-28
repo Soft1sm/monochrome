@@ -1,0 +1,14 @@
+css
+body {
+  background-color: #0F0F0F;
+}
+
+.pg1 {
+  width: 100%;
+  height: 100%;
+}
+
+.footer {
+  display: block;
+  margin: 0 auto 15px auto; 
+  max-width: 50px; 
