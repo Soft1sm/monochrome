@@ -42,7 +42,6 @@
       text-align: center;
     }
 
-    /* Responsive layout for mobile screens */
     @media (max-width: 600px) {
       .panel {
         width: 100%;
@@ -54,7 +53,6 @@
 <body>
 
   <main class="comic-strip">
-    <!-- Single dynamic panel -->
     <section class="panel">
       <img id="comic-img" src="img/pg1.jpg" alt="Comic Page">
     </section>
@@ -73,18 +71,15 @@
 
   <script>
     let currentPage = 1;
-    // Update this single number whenever you upload a new page
     const totalPages = 5; 
 
     function changePage(step) {
       const newPage = currentPage + step;
       if (newPage >= 1 && newPage <= totalPages) {
         currentPage = newPage;
-        // Updated path to match your "img/pg1.jpg" naming format
         document.getElementById('comic-img').src = `img/pg${currentPage}.jpg`;
         document.getElementById('page-indicator').innerText = `Page ${currentPage}`;
         
-        // Automatically scrolls back to the top when turning the page
         window.scrollTo(0, 0);
       }
     }
