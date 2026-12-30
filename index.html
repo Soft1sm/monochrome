@@ -1,74 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <style>
-    dialog::backdrop {
-      background: rgba(0, 0, 0, 0.85);
-      backdrop-filter: blur(8px);
-    }
-
-    /* box style for cw */
-    #content-warning {
-      max-width: 450px;
-      padding: 2rem;
-      border: none;
-      text-align: center;
-      font-family: sans-serif;
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
-    }
-
-    .cw-buttons {
-      margin-top: 1.5rem;
-      display: flex;
-      gap: 1rem;
-      justify-content: center;
-    }
-
-    button {
-      padding: 0.6rem 1.2rem;
-      cursor: pointer;
-      border-radius: 4px;
-      border: none;
-      font-weight: bold;
-    }
-
-    #enter-btn { background: #000; color: #fff; }
-    #leave-btn { background: #000; color: #fff; }
-  </style>
-</head>
-<body>
-
-  <dialog id="content-warning">
-    <h2>Content Warning</h2>
-    <img src="img/warning1.gif" alt="wip" width="90" height="85"> <img src="img_girl.jpg" alt="Girl in a jacket" width="100" height="100">
-    <p>This comic includes depcitions of abusive relationships, sexual theming, and other topics that may be deemed as disturbing or uncomfortable. All aspects included are used in a way of expressing narrative plots in communion to the story presented. Viewer discretion is advised.</p>
-    <div class="cw-buttons">
-      <button id="enter-btn">Accept</button>
-      <button id="leave-btn">Leave</button>
-    </div>
-  </dialog>
-
-  <script>
-    const warningModal = document.getElementById('content-warning');
-    const enterBtn = document.getElementById('enter-btn');
-    const leaveBtn = document.getElementById('leave-btn');
-
-    warningModal.showModal();
-
-    warningModal.addEventListener('cancel', (event) => {
-      event.preventDefault();
-    });
-
-    enterBtn.addEventListener('click', () => {
-      warningModal.close();
-    });
-
-    leaveBtn.addEventListener('click', () => {
-      window.location.href = 'https://x.com/YipeeeeIz';
-    });
-  </script>
-
-
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>monochrome</title>
@@ -82,37 +14,41 @@
       align-items: center;
       padding: 40px 20px;
       color: #FFFFFF;
+      margin: 0;
     }
 
     /* specific panel lala */
     .panel {
       position: relative;
-      height: 6000px;
       width: 450px;
-      overflow: hidden;
+      max-width: 100%;
       background-color: #000000;
     }
 
     /* the art */
     .panel img {
       width: 100%;
-      height: 100%;
-      object-fit: cover;
+      height: auto;
       display: block;
     }
 
     .comic-nav { 
-      margin: 20px 0; }
+      margin: 20px 0; 
+    }
 
     footer {
       text-align: center;
+    }
+
+    footer img {
+      max-width: 100%;
+      height: auto;
     }
 
     /* nokia users */
     @media (max-width: 600px) {
       .panel {
         width: 100%;
-        height: auto;
       }
     }
   </style>
