@@ -38,7 +38,6 @@
 </head>
 <body>
 
-<!-- Content Warning Modal -->
   <dialog id="content-warning">
     <h2>Content Warning</h2>
     <img src="img/warning1.gif" alt="wip" width="90" height="85"> <img src="img_girl.jpg" alt="Girl in a jacket" width="100" height="100">
@@ -54,20 +53,16 @@
     const enterBtn = document.getElementById('enter-btn');
     const leaveBtn = document.getElementById('leave-btn');
 
-    // Show the modal immediately when the page loads
     warningModal.showModal();
 
-    // Prevent users from closing the warning by pressing the Escape key
     warningModal.addEventListener('cancel', (event) => {
       event.preventDefault();
     });
 
-    // Close the warning when they click "Enter"
     enterBtn.addEventListener('click', () => {
       warningModal.close();
     });
 
-    // Redirect away if they click "Leave"
     leaveBtn.addEventListener('click', () => {
       window.location.href = 'https://x.com/YipeeeeIz';
     });
@@ -89,7 +84,7 @@
       color: #FFFFFF;
     }
 
-    /* Individual comic panels */
+    /* specific panel lala */
     .panel {
       position: relative;
       height: 6000px;
@@ -99,7 +94,7 @@
       background-color: #000000;
     }
 
-    /* Panel artwork */
+    /* the art */
     .panel img {
       width: 100%;
       height: 100%;
@@ -115,7 +110,7 @@
       text-align: center;
     }
 
-    /* Responsive layout for mobile screens */
+    /* nokia users */
     @media (max-width: 600px) {
       .panel {
         width: 100%;
